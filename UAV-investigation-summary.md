@@ -36,12 +36,18 @@ Phantom 4
 Automatic Obstacle Evasion, Improved battery
 4K Camera, RAW file types supported, Vision positioning Sensor 
 - price: $1,800 (pro version)
-- flight time: 28min
+- flight time: 28 min
 
 
 
 Company: 3DR
 IRIS+
+GPS automatic flight system, automatic take-off and landing, support return-to-home
 - DIY product
+- flight time: 22 min
+- receiving distance: 1km
 
 SOLO
+easy to control, automatic flight navigation system (ex: smart shot, follow me, cable cam, orbit, etc...), support return-to-home
+- flight time: 15 min
+- receiving distance: 500m
