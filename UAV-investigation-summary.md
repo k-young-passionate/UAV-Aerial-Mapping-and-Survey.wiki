@@ -42,8 +42,8 @@ Image Processing Unit launched
 ※Gimbal: Tool for minimizing shakiness of cameras
 
 ※Camera
-X5 – broadcasting quality
-X7 – Ultimate Flight Camera, $4,300
+X5 – broadcasting quality\
+X7 – Ultimate Flight Camera, $4,300\
 Z3 – 360 degree turnable Gimbal
 
 
