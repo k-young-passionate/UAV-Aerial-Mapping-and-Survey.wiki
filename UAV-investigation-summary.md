@@ -1,11 +1,11 @@
 # Drone
 ## Company: DJI
 ### Inspire Series
-- Expert version\
+- Expert version
 
 **Inspire 1**\
 The performances of CPU is 4 times better than Phantom3(DJI) \
-\
+
 □Version\
 Inspire 1: 4K 30fps
 - price: $2,000
@@ -32,7 +32,7 @@ Z3 – 360 degree turnable Gimbal
 
 
 ### Phantom Series
-- Amatuer version
+- Amatuer version\
 **Phantom 4**\
 Automatic Obstacle Evasion, Improved battery
 4K Camera, RAW file types supported, Vision positioning Sensor
