@@ -32,9 +32,9 @@ Inspire V2: Motor and lottor is same as Inspire Pro
 Inspire RAW: supports X5R, Save images as RAW file type, supports SSD
 
 
-**Inspire 2**
+**Inspire 2**\
 Improved battery, 5.2K Camera, Obstacle Evasion System,
-Image Processing Unit launched \
+Image Processing Unit launched
 - price: $3,000
 - flight time: 27 min
 
