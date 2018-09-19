@@ -17,7 +17,7 @@
 **Inspire 1**\
 The performances of CPU is 4 times better than Phantom3(DJI) \
 
-□Version
+□ Version
 
 Inspire 1: 4K 30fps
 - price: $2,000
@@ -50,8 +50,7 @@ Z3 – 360 degree turnable Gimbal
 ### Phantom Series
 - Amatuer version\
 **Phantom 4**\
-Automatic Obstacle Evasion, Improved battery
-4K Camera, RAW file types supported, Vision positioning Sensor
+Automatic Obstacle Evasion, Improved battery, 4K Camera, RAW file types supported, Vision positioning Sensor
 - price: $1,800 (pro version)
 - flight time: 28 min
 
