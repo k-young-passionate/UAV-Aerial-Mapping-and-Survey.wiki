@@ -6,15 +6,15 @@
 **Inspire 1**\
 The performances of CPU is 4 times better than Phantom3(DJI) \
 
-□Version\
+□Version
 
 Inspire 1: 4K 30fps
 - price: $2,000
-- flight time: 18 min\
+- flight time: 18 min
 
 Inspire Pro: Gimbal supports X5
 - price: $3,900
-- flight time: 15 min\
+- flight time: 15 min
 
 Inspire V2: Motor and lottor is same as Inspire Pro
 
