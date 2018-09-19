@@ -1,45 +1,56 @@
 
 # Mapping Software Investigation
+
 ## PhotoScan (Agisoft)
 - platform: Linux, Windows
 - price: maximum $3500
 - http://www.agisoft.com/
+
 ## PhotoModeler
 - platform: Windows
 - price: $1145
 - https://www.photomodeler.com/index.html
+
 ## Pix4D
 - platform: Windows, MacOS, Cloud
 - price: $2,000
 - https://pix4d.com/
+
 ## EnsoMOSAIC
 - platform: Windows
 - price: $900
 - http://www.mosaicmill.com/
+
 ## MicMac
 - platform: Linux, Windows
 - price: free
 - https://micmac.ensg.eu/index.php/Accueil
+
 ## OpenDroneMap
 - platform: Linux, Windows
 - price: free
 - https://www.opendronemap.org/
+
 ## openMVG
 - platform: Linux, Windows
 - price: free
 - https://github.com/openMVG/openMVG
+
 ## DroneMapper
 - platform: Web-Based
 - price: free
 - https://dronemapper.com/
+
 ## Free Online Image Map Generator
 - platform: Web-Based
 - price: free
 - https://www.image-map.net/
+
 ## Image-Maps
 - platform: Web-Based
 - price: ???
 - https://www.image-maps.com/
+
 ## DroneDeploy
 - platform: 
 - price: $129 per month / $2,988 per year (business plan)
