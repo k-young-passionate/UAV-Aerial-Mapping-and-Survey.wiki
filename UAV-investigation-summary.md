@@ -140,3 +140,7 @@ it supports basic survey
 - platform: Web-Based
 - price: ???
 - https://www.image-maps.com/
+## DroneDeploy
+- platform: 
+- price: $129 per month / $2,988 per year (business plan)
+- https://www.dronedeploy.com/
