@@ -1,0 +1,1 @@
+http://www.aganytime.com/Documents/ArticlePDFs/LateCornHarvestIssues_DK_Alert.pdf
